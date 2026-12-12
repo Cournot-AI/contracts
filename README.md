@@ -1,12 +1,11 @@
 # contracts
 
-Solidity smart contracts built with Hardhat 3, OpenZeppelin, and ERC1967 upgradeable proxies.
+Solidity smart contracts built with Hardhat 3, OpenZeppelin and LayerZero V2.
 
 ## Stack
 
 - Hardhat 3 + ethers.js + chai
-- OpenZeppelin Contracts (upgradeable)
-- ERC1967 proxy pattern (UUPS)
+- OpenZeppelin Contracts
 - LayerZero V2 OFT
 
 ## Setup
@@ -25,7 +24,7 @@ npx hardhat compile
 ## Test
 
 ```shell
-npx hardhat test
+npm test
 ```
 
 ## COURT token (LayerZero OFT)

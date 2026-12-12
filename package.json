@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "postinstall": "node scripts/patch-lz-exports.mjs"
+    "postinstall": "node scripts/patch-lz-exports.mjs",
+    "test": "hardhat test"
   },
   "devDependencies": {
     "@nomicfoundation/hardhat-ethers": "^4.0.6",

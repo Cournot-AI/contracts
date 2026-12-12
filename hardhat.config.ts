@@ -9,6 +9,7 @@ const testnetAccounts = process.env.TESTNET_PRIVATE_KEY ? [process.env.TESTNET_P
 export default defineConfig({
   plugins: [hardhatToolboxMochaEthersPlugin],
   solidity: {
+    npmFilesToBuild: ["@openzeppelin/contracts/proxy/ERC1967/ERC1967Proxy.sol"],
     profiles: {
       default: {
         version: "0.8.28",
